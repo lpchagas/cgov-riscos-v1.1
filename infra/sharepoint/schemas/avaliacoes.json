@@ -1,0 +1,21 @@
+{
+  "listName": "AvaliacoesRisco",
+  "description": "Histórico de avaliações de probabilidade e impacto por risco",
+  "note": "Separado de RevisoesRisco: avaliar = reclassificar probabilidade/impacto; revisar = decidir sobre o risco",
+  "columns": [
+    { "name": "RiscoId",         "type": "Number",   "required": true,  "indexed": true  },
+    { "name": "RiscoNome",       "type": "Text",     "required": false, "indexed": false },
+    { "name": "TipoAvaliacao",   "type": "Choice",   "required": true,  "indexed": false,
+      "choices": ["Periódica","Evento","Revisão Extraordinária"] },
+    { "name": "Probabilidade",   "type": "Number",   "required": true,  "indexed": false, "min": 1, "max": 5 },
+    { "name": "Impacto",         "type": "Number",   "required": true,  "indexed": false, "min": 1, "max": 5 },
+    { "name": "NivelCalculado",  "type": "Number",   "required": false, "indexed": false,
+      "note": "Score numérico Probabilidade × Impacto (1–25)" },
+    { "name": "ApetiteRisco",    "type": "Choice",   "required": false, "indexed": false,
+      "choices": ["Aversão","Cautela","Tolerância","Propensão"] },
+    { "name": "DataAvaliacao",   "type": "DateTime", "required": true,  "indexed": true,  "format": "DateOnly" },
+    { "name": "AvaliadorEmail",  "type": "Text",     "required": true,  "indexed": false },
+    { "name": "AvaliadorNome",   "type": "Text",     "required": true,  "indexed": false },
+    { "name": "Justificativa",   "type": "Note",     "required": true,  "indexed": false }
+  ]
+}

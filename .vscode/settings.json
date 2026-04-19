@@ -1,0 +1,14 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "eslint.validate": ["typescript", "typescriptreact"],
+  "cSpell.language": "en,pt-BR",
+  "files.eol": "\n",
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true
+}

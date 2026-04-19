@@ -1,0 +1,20 @@
+{
+  "listName": "CategoriasRisco",
+  "description": "Tabela de domínios de classificação de riscos",
+  "columns": [
+    { "name": "CodigoCategoria", "type": "Text",    "required": true,  "indexed": false },
+    { "name": "TipoRisco",       "type": "Choice",  "required": true,  "indexed": false,
+      "choices": ["Estratégico","Operacional","Compliance","Financeiro","Reputacional","Ambiental"] },
+    { "name": "Descricao",       "type": "Note",    "required": false, "indexed": false },
+    { "name": "Cor",             "type": "Text",    "required": false, "indexed": false },
+    { "name": "Ativa",           "type": "Boolean", "required": false, "indexed": false, "default": true }
+  ],
+  "seedData": [
+    { "Title": "Risco Estratégico",   "CodigoCategoria": "CAT-EST", "TipoRisco": "Estratégico",  "Cor": "#1B5E3B", "Ativa": true },
+    { "Title": "Risco Operacional",   "CodigoCategoria": "CAT-OPE", "TipoRisco": "Operacional",  "Cor": "#1565C0", "Ativa": true },
+    { "Title": "Risco de Compliance", "CodigoCategoria": "CAT-COM", "TipoRisco": "Compliance",   "Cor": "#4A148C", "Ativa": true },
+    { "Title": "Risco Financeiro",    "CodigoCategoria": "CAT-FIN", "TipoRisco": "Financeiro",   "Cor": "#E65100", "Ativa": true },
+    { "Title": "Risco Reputacional",  "CodigoCategoria": "CAT-REP", "TipoRisco": "Reputacional", "Cor": "#880E4F", "Ativa": true },
+    { "Title": "Risco Ambiental",     "CodigoCategoria": "CAT-AMB", "TipoRisco": "Ambiental",    "Cor": "#33691E", "Ativa": true }
+  ]
+}

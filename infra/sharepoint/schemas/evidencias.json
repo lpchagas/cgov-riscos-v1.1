@@ -1,0 +1,19 @@
+{
+  "listName": "Evidencias",
+  "description": "Documentos e comprovantes vinculados a riscos, controles, planos ou ações",
+  "note": "Padrão polimórfico: ContextoTipo + ContextoId identificam a entidade de origem. Evita múltiplos FKs anuláveis.",
+  "columns": [
+    { "name": "ContextoTipo",        "type": "Choice",   "required": true,  "indexed": true,
+      "choices": ["Risco","Controle","Plano","Acao"] },
+    { "name": "ContextoId",          "type": "Number",   "required": true,  "indexed": true  },
+    { "name": "ContextoNome",        "type": "Text",     "required": false, "indexed": false },
+    { "name": "TipoEvidencia",       "type": "Choice",   "required": true,  "indexed": false,
+      "choices": ["Documento","Foto","Link","Relatório","Ata","Outro"] },
+    { "name": "Descricao",           "type": "Note",     "required": true,  "indexed": false },
+    { "name": "ArquivoOuLink",       "type": "Text",     "required": false, "indexed": false,
+      "note": "URL do arquivo na Biblioteca de Documentos do SharePoint ou link externo" },
+    { "name": "DataRegistro",        "type": "DateTime", "required": true,  "indexed": true,  "format": "DateOnly" },
+    { "name": "RegistradoPorEmail",  "type": "Text",     "required": true,  "indexed": false },
+    { "name": "RegistradoPorNome",   "type": "Text",     "required": true,  "indexed": false }
+  ]
+}

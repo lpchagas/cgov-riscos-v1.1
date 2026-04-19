@@ -1,0 +1,12 @@
+{
+  "listName": "Processos",
+  "description": "Macroprocessos e processos organizacionais por unidade do ICMBio",
+  "columns": [
+    { "name": "CodigoProcesso", "type": "Text",    "required": true,  "indexed": true,
+      "note": "Formato sugerido: PROC-GEST-001" },
+    { "name": "UnidadeId",      "type": "Number",  "required": true,  "indexed": true  },
+    { "name": "UnidadeNome",    "type": "Text",     "required": false, "indexed": false },
+    { "name": "Descricao",      "type": "Note",     "required": false, "indexed": false },
+    { "name": "Ativo",          "type": "Boolean",  "required": false, "indexed": false, "default": true }
+  ]
+}

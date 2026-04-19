@@ -1,0 +1,16 @@
+{
+  "listName": "RevisoesRisco",
+  "description": "Revisões periódicas com decisão formal sobre o risco",
+  "note": "Diferente de AvaliacoesRisco: revisar = decidir o que fazer com o risco (manter, escalar, encerrar)",
+  "columns": [
+    { "name": "RiscoId",       "type": "Number",   "required": true,  "indexed": true  },
+    { "name": "RiscoNome",     "type": "Text",     "required": false, "indexed": false },
+    { "name": "DataRevisao",   "type": "DateTime", "required": true,  "indexed": true,  "format": "DateOnly" },
+    { "name": "RevisorEmail",  "type": "Text",     "required": true,  "indexed": false },
+    { "name": "RevisorNome",   "type": "Text",     "required": true,  "indexed": false },
+    { "name": "Decisao",       "type": "Choice",   "required": true,  "indexed": false,
+      "choices": ["Manter","Escalar","Encerrar","Revisar Tratamento"] },
+    { "name": "ResumoRevisao", "type": "Note",     "required": true,  "indexed": false },
+    { "name": "ProximaRevisao","type": "DateTime", "required": false, "indexed": false, "format": "DateOnly" }
+  ]
+}

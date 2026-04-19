@@ -1,0 +1,23 @@
+{
+  "listName": "PlanosTratamento",
+  "description": "Planos de resposta ao risco — nível intermediário entre Riscos e AcoesTratamento",
+  "note": "Um risco pode ter múltiplos planos com estratégias distintas (ex.: mitigar + aceitar)",
+  "columns": [
+    { "name": "CodigoPlano",      "type": "Text",     "required": true,  "indexed": true,
+      "note": "Formato sugerido: CGOV-PLANO-AAAA-NNN" },
+    { "name": "RiscoId",          "type": "Number",   "required": true,  "indexed": true  },
+    { "name": "RiscoNome",        "type": "Text",     "required": false, "indexed": false },
+    { "name": "Estrategia",       "type": "Choice",   "required": true,  "indexed": false,
+      "choices": ["Mitigar","Aceitar","Transferir","Evitar"] },
+    { "name": "DescricaoPlano",   "type": "Note",     "required": true,  "indexed": false },
+    { "name": "ResponsavelEmail", "type": "Text",     "required": true,  "indexed": false },
+    { "name": "ResponsavelNome",  "type": "Text",     "required": true,  "indexed": false },
+    { "name": "DataInicio",       "type": "DateTime", "required": false, "indexed": false, "format": "DateOnly" },
+    { "name": "DataFimPrevista",  "type": "DateTime", "required": true,  "indexed": true,  "format": "DateOnly" },
+    { "name": "Status",           "type": "Choice",   "required": true,  "indexed": true,
+      "choices": ["Não Iniciado","Em Andamento","Concluído","Cancelado"],
+      "default": "Não Iniciado" },
+    { "name": "CustoEstimado",    "type": "Number",   "required": false, "indexed": false,
+      "note": "Valor em reais (R$)" }
+  ]
+}

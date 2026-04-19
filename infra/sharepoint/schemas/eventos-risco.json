@@ -1,0 +1,16 @@
+{
+  "listName": "EventosRisco",
+  "description": "Registro de materialização do risco — quando o risco se torna um incidente real",
+  "note": "Essencial para lições aprendidas, retroalimentação do ciclo de gestão e relatórios ao TCU",
+  "columns": [
+    { "name": "RiscoId",            "type": "Number",   "required": true,  "indexed": true  },
+    { "name": "RiscoNome",          "type": "Text",     "required": false, "indexed": false },
+    { "name": "DataEvento",         "type": "DateTime", "required": true,  "indexed": true,  "format": "DateOnly" },
+    { "name": "DescricaoEvento",    "type": "Note",     "required": true,  "indexed": false },
+    { "name": "ImpactoReal",        "type": "Number",   "required": false, "indexed": false,
+      "note": "Score estimado do impacto ocorrido (escala livre ou 1–25)" },
+    { "name": "LicoesAprendidas",   "type": "Note",     "required": false, "indexed": false },
+    { "name": "RegistradoPorEmail", "type": "Text",     "required": true,  "indexed": false },
+    { "name": "RegistradoPorNome",  "type": "Text",     "required": true,  "indexed": false }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.17/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.17",
+  "version": "0.1.0",
+  "id": "{{APP_ID}}",
+  "packageName": "br.gov.icmbio.cgov.riscos",
+  "developer": {
+    "name": "ICMBio — Coordenação de Governança",
+    "websiteUrl": "https://www.icmbio.gov.br",
+    "privacyUrl": "https://www.icmbio.gov.br",
+    "termsOfUseUrl": "https://www.icmbio.gov.br"
+  },
+  "name": {
+    "short": "Gestão de Riscos",
+    "full": "Sistema de Gerenciamento de Riscos Organizacionais — ICMBio"
+  },
+  "description": {
+    "short": "Gerenciamento de riscos organizacionais do ICMBio.",
+    "full": "Sistema para identificação, avaliação, tratamento, monitoramento e comunicação de riscos organizacionais do ICMBio, em conformidade com a IN Conjunta MP/CGU nº 01/2016 e alinhado ao framework ABNT ISO 31000:2018."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#1B5E3B",
+  "staticTabs": [
+    {
+      "entityId": "home",
+      "name": "Início",
+      "contentUrl": "{{TAB_ENDPOINT}}/",
+      "websiteUrl": "{{TAB_ENDPOINT}}/",
+      "scopes": ["personal", "team"]
+    },
+    {
+      "entityId": "inventario",
+      "name": "Inventário de Riscos",
+      "contentUrl": "{{TAB_ENDPOINT}}/inventario",
+      "websiteUrl": "{{TAB_ENDPOINT}}/inventario",
+      "scopes": ["personal", "team"]
+    },
+    {
+      "entityId": "tratamento",
+      "name": "Tratamento",
+      "contentUrl": "{{TAB_ENDPOINT}}/tratamento",
+      "websiteUrl": "{{TAB_ENDPOINT}}/tratamento",
+      "scopes": ["personal", "team"]
+    },
+    {
+      "entityId": "dashboards",
+      "name": "Dashboards",
+      "contentUrl": "{{TAB_ENDPOINT}}/monitoramento",
+      "websiteUrl": "{{TAB_ENDPOINT}}/monitoramento",
+      "scopes": ["personal", "team"]
+    },
+    {
+      "entityId": "relatorios",
+      "name": "Relatórios",
+      "contentUrl": "{{TAB_ENDPOINT}}/relatorios",
+      "websiteUrl": "{{TAB_ENDPOINT}}/relatorios",
+      "scopes": ["personal", "team"]
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": [
+    "{{TAB_DOMAIN}}"
+  ],
+  "webApplicationInfo": {
+    "id": "{{APP_ID}}",
+    "resource": "api://{{TAB_DOMAIN}}/{{APP_ID}}"
+  }
+}

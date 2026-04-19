@@ -1,0 +1,18 @@
+{
+  "listName": "Auditoria",
+  "description": "Trilha imutável de todas as alterações do sistema. Somente o sistema escreve nesta lista — nunca editar manualmente.",
+  "columns": [
+    { "name": "EntidadeTipo",  "type": "Choice",   "required": true,  "indexed": true,
+      "choices": ["Risco","Controle","Plano","Acao","Avaliacao","Revisao","Evento","Comentario"] },
+    { "name": "EntidadeId",    "type": "Number",   "required": true,  "indexed": true  },
+    { "name": "EntidadeNome",  "type": "Text",     "required": false, "indexed": false },
+    { "name": "UsuarioEmail",  "type": "Text",     "required": true,  "indexed": true  },
+    { "name": "UsuarioNome",   "type": "Text",     "required": true,  "indexed": false },
+    { "name": "DataHora",      "type": "DateTime", "required": true,  "indexed": true,  "format": "DateTime" },
+    { "name": "Operacao",      "type": "Choice",   "required": true,  "indexed": false,
+      "choices": ["Criar","Editar","Excluir","Aprovar","Rejeitar","Escalar"] },
+    { "name": "CampoAlterado", "type": "Text",     "required": false, "indexed": false },
+    { "name": "ValorAnterior", "type": "Note",     "required": false, "indexed": false },
+    { "name": "ValorNovo",     "type": "Note",     "required": false, "indexed": false }
+  ]
+}

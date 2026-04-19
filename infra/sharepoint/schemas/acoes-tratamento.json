@@ -1,0 +1,22 @@
+{
+  "listName": "AcoesTratamento",
+  "description": "Ações que compõem cada plano de tratamento de risco",
+  "note": "Agora vinculada a PlanosTratamento (não mais diretamente a Riscos)",
+  "columns": [
+    { "name": "CodigoAcao",          "type": "Text",     "required": true,  "indexed": true,
+      "note": "Formato sugerido: CGOV-ACAO-AAAA-NNN" },
+    { "name": "PlanoId",             "type": "Number",   "required": true,  "indexed": true  },
+    { "name": "PlanoNome",           "type": "Text",     "required": false, "indexed": false },
+    { "name": "ResponsavelEmail",    "type": "Text",     "required": true,  "indexed": false },
+    { "name": "ResponsavelNome",     "type": "Text",     "required": true,  "indexed": false },
+    { "name": "DataInicio",          "type": "DateTime", "required": false, "indexed": false, "format": "DateOnly" },
+    { "name": "DataFimPrevista",     "type": "DateTime", "required": true,  "indexed": true,  "format": "DateOnly" },
+    { "name": "DataConclusao",       "type": "DateTime", "required": false, "indexed": false, "format": "DateOnly" },
+    { "name": "Status",              "type": "Choice",   "required": true,  "indexed": true,
+      "choices": ["Não Iniciado","Em Andamento","Concluído","Cancelado","Atrasado"],
+      "default": "Não Iniciado" },
+    { "name": "PercentualConclusao", "type": "Number",   "required": false, "indexed": false, "min": 0, "max": 100, "default": 0 },
+    { "name": "ResultadoEsperado",   "type": "Note",     "required": false, "indexed": false },
+    { "name": "Observacoes",         "type": "Note",     "required": false, "indexed": false }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "listName": "Comentarios",
+  "description": "Comunicação interna associada a cada risco",
+  "columns": [
+    { "name": "RiscoId",               "type": "Number",   "required": true,  "indexed": true  },
+    { "name": "Texto",                 "type": "Note",     "required": true,  "indexed": false },
+    { "name": "AutorEmail",            "type": "Text",     "required": true,  "indexed": false },
+    { "name": "AutorNome",             "type": "Text",     "required": true,  "indexed": false },
+    { "name": "DataComentario",        "type": "DateTime", "required": true,  "indexed": true,  "format": "DateOnly" },
+    { "name": "MencoesEmails",         "type": "Text",     "required": false, "indexed": false }
+  ]
+}

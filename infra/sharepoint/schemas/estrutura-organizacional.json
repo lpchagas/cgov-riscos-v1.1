@@ -1,0 +1,17 @@
+{
+  "listName": "EstruturaOrganizacional",
+  "description": "Cadastro hierárquico de todas as unidades organizacionais do ICMBio",
+  "columns": [
+    { "name": "CodigoUnidade",    "type": "Text",    "required": true,  "indexed": true  },
+    { "name": "Sigla",            "type": "Text",    "required": true,  "indexed": true  },
+    { "name": "Tipo",             "type": "Choice",  "required": true,  "indexed": true,
+      "choices": ["UC","NGI","Centro de Pesquisa","Coordenação","Gerência Regional","Diretoria","Presidência"] },
+    { "name": "ParenteSigla",     "type": "Text",    "required": false, "indexed": false },
+    { "name": "ParenteNome",      "type": "Text",    "required": false, "indexed": false },
+    { "name": "ResponsavelNome",  "type": "Text",    "required": false, "indexed": false },
+    { "name": "ResponsavelEmail", "type": "Text",    "required": false, "indexed": false },
+    { "name": "MacroprocessoNome","type": "Text",    "required": false, "indexed": false },
+    { "name": "UF",               "type": "Text",    "required": false, "indexed": false },
+    { "name": "Ativo",            "type": "Boolean", "required": false, "indexed": false, "default": true }
+  ]
+}

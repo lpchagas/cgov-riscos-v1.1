@@ -1,0 +1,20 @@
+{
+  "listName": "Controles",
+  "description": "Controles internos associados a cada risco — base para justificar o nível residual",
+  "columns": [
+    { "name": "RiscoId",             "type": "Number",   "required": true,  "indexed": true  },
+    { "name": "RiscoNome",           "type": "Text",     "required": false, "indexed": false },
+    { "name": "Descricao",           "type": "Note",     "required": true,  "indexed": false },
+    { "name": "Tipo",                "type": "Choice",   "required": true,  "indexed": false,
+      "choices": ["Preventivo","Detectivo","Corretivo"] },
+    { "name": "ResponsavelEmail",    "type": "Text",     "required": true,  "indexed": false },
+    { "name": "ResponsavelNome",     "type": "Text",     "required": true,  "indexed": false },
+    { "name": "Periodicidade",       "type": "Choice",   "required": true,  "indexed": false,
+      "choices": ["Contínuo","Diário","Semanal","Mensal","Trimestral","Semestral","Anual"] },
+    { "name": "Eficacia",            "type": "Choice",   "required": false, "indexed": false,
+      "choices": ["Adequado","Parcialmente Adequado","Inadequado","Não Avaliado"],
+      "default": "Não Avaliado" },
+    { "name": "DataUltimaAvaliacao", "type": "DateTime", "required": false, "indexed": false, "format": "DateOnly" },
+    { "name": "Observacoes",         "type": "Note",     "required": false, "indexed": false }
+  ]
+}
